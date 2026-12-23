@@ -1,0 +1,114 @@
+CHECKERS_MATCH_LOG_V1
+1. Red: g3-h4
+2. Black: b6-c5
+3. Red: e3-f4
+4. Black: f6-g5
+5. Red: h4xf6
+6. Black: e7xg5xe3
+7. Red: d2xf4
+8. Black: d6-e5
+9. Red: f4xd6
+10. Black: c7xe5
+11. Red: f2-g3
+12. Black: a7-b6
+13. Red: e1-f2
+14. Black: c5-d4
+15. Red: c1-d2
+16. Black: g7-f6
+17. Red: a3-b4
+18. Black: d8-c7
+19. Red: b2-a3
+20. Black: d4xb2
+21. Red: a1xc3
+22. Black: b6-c5
+23. Red: b4xd6
+24. Black: h6-g5
+25. Red: f2-e3
+26. Black: h8-g7
+27. Red: a3-b4
+28. Black: e5-d4
+29. Red: e3xc5
+30. Black: c7xe5
+31. Red: c5-d6
+32. Black: g7-h6
+33. Red: d2-e3
+34. Black: g5-f4
+35. Red: e3xg5xe7
+36. Black: b8-a7
+37. Red: e7-d8(K)
+38. Black: e5-f4
+39. Red: g3xe5
+40. Black: f8-g7
+41. Red: d8-c7
+42. Black: a7-b6
+43. Red: c7xa5
+44. Black: g7-f6
+45. Red: e5xg7
+46. Black: h6-g5
+47. Red: g7-f8(K)
+48. Black: g5-f4
+49. Red: f8-g7
+50. Black: f4-e3
+51. Red: d6-e7
+52. Black: e3-d2
+53. Red: e7-d8(K)
+54. Black: d2-e1(K)
+55. Red: d8-e7
+56. Black: e1-f2
+REPLAY_DATA
+MOVE 1 0 2 5 6 4 7 0
+MOVE 2 0 2 2 1 3 2 0
+MOVE 1 0 2 5 4 4 5 0
+MOVE 2 0 2 2 5 3 6 0
+MOVE 1 0 2 4 7 2 5 1 3 6 2
+MOVE 2 0 3 1 4 3 6 5 4 2 2 5 1 4 5 1
+MOVE 1 0 2 6 3 4 5 1 5 4 2
+MOVE 2 0 2 2 3 3 4 0
+MOVE 1 0 2 4 5 2 3 1 3 4 2
+MOVE 2 0 2 1 2 3 4 1 2 3 1
+MOVE 1 0 2 6 5 5 6 0
+MOVE 2 0 2 1 0 2 1 0
+MOVE 1 0 2 7 4 6 5 0
+MOVE 2 0 2 3 2 4 3 0
+MOVE 1 0 2 7 2 6 3 0
+MOVE 2 0 2 1 6 2 5 0
+MOVE 1 0 2 5 0 4 1 0
+MOVE 2 0 2 0 3 1 2 0
+MOVE 1 0 2 6 1 5 0 0
+MOVE 2 0 2 4 3 6 1 1 5 2 1
+MOVE 1 0 2 7 0 5 2 1 6 1 2
+MOVE 2 0 2 2 1 3 2 0
+MOVE 1 0 2 4 1 2 3 1 3 2 2
+MOVE 2 0 2 2 7 3 6 0
+MOVE 1 0 2 6 5 5 4 0
+MOVE 2 0 2 0 7 1 6 0
+MOVE 1 0 2 5 0 4 1 0
+MOVE 2 0 2 3 4 4 3 0
+MOVE 1 0 2 5 4 3 2 1 4 3 2
+MOVE 2 0 2 1 2 3 4 1 2 3 1
+MOVE 1 0 2 3 2 2 3 0
+MOVE 2 0 2 1 6 2 7 0
+MOVE 1 0 2 6 3 5 4 0
+MOVE 2 0 2 3 6 4 5 0
+MOVE 1 0 3 5 4 3 6 1 4 2 4 5 2 2 5 2
+MOVE 2 0 2 0 1 1 0 0
+MOVE 1 1 2 1 4 0 3 0
+MOVE 2 0 2 3 4 4 5 0
+MOVE 1 0 2 5 6 3 4 1 4 5 2
+MOVE 2 0 2 0 5 1 6 0
+MOVE 1 0 2 0 3 1 2 0
+MOVE 2 0 2 1 0 2 1 0
+MOVE 1 0 2 1 2 3 0 1 2 1 2
+MOVE 2 0 2 1 6 2 5 0
+MOVE 1 0 2 3 4 1 6 1 2 5 2
+MOVE 2 0 2 2 7 3 6 0
+MOVE 1 1 2 1 6 0 5 0
+MOVE 2 0 2 3 6 4 5 0
+MOVE 1 0 2 0 5 1 6 0
+MOVE 2 0 2 4 5 5 4 0
+MOVE 1 0 2 2 3 1 4 0
+MOVE 2 0 2 5 4 6 3 0
+MOVE 1 1 2 1 4 0 3 0
+MOVE 2 1 2 6 3 7 4 0
+MOVE 1 0 2 0 3 1 4 0
+MOVE 2 0 2 7 4 6 5 0
